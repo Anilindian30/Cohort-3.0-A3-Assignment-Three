@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+        height: 100%;
+        width: 100%;
+        background-image: url(bgimg.jpg);
+        background-size: cover;
+}
+.content{
+    padding: 20px 0px 0px 200px;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+}
+.content h1{
+    color: rgb(211, 202, 202);
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.content p{
+    margin-right: -120px;
+    color: rgb(211, 202, 202);
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.section1{
+    margin-top: -10px;
+    margin-left: 10%;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.box{
+    margin: 20px;
+    padding: 20px 20px;
+    width: 220px;
+    height: 300px;
+    background-color: rgb(69, 86, 134);
+    border-radius: 20px;
+}
+.box img{
+    width: 180px;
+    border-radius: 40px;
+    border: 2px solid white;
+}
+.section2{
+    margin-top: -20px;
+    margin-left: 10%;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.text{
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.text h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+}
+.text p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 10px;
+}
+.box button{
+    margin: 25px 0px 0px 30px;
+    padding: 5px 25px;
+    border-radius: 50px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(69, 86, 134);
+    border: 3px solid rgb(176, 107, 240);
+}
